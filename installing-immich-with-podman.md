@@ -20,7 +20,7 @@ sudo podman network create \
   immich_network
 ```
 
-> **Note:** Replace `eth0` with your actual network interface.
+> **Note:** Replace `eth0` and `ip` with your actual network interface.
 
 ---
 
